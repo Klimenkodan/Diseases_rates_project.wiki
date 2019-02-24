@@ -1,1 +1,1 @@
-[Привет, Андрей](https://www.youtube.com/watch?v=AS3kA_AtRTo&t=1m3s)
+None
